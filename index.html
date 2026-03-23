@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Favorite Person</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pangolin&family=Quicksand:wght@500;700&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #ffeef2;
+            font-family: 'Quicksand', sans-serif;
+            overflow: hidden;
+            color: #ff7495;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(255, 154, 178, 0.3);
+            width: 85%;
+            max-width: 400px;
+            position: relative;
+            z-index: 10;
+            transition: all 0.3s ease;
+        }
+
+        .page {
+            display: none;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .active {
+            display: block;
+        }
+
+        h1 {
+            font-family: 'Pangolin', cursive;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: #ff9aaf;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 20px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 154, 178, 0.4);
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #ff7495;
+            transform: scale(1.05);
+        }
+
+        .emoji {
+            font-size: 50px;
+            margin-bottom: 10px;
+            display: block;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .heart {
+            position: absolute;
+            color: #ffb7c5;
+            animation: fly 6s linear infinite;
+            opacity: 0.6;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        @keyframes fly {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="heart-container"></div>
+
+    <div class="container">
+        <div class="page active" id="p1">
+            <span class="emoji">🌸</span>
+            <h1>HALWA <br> AQELA ZAHWA</h1>
+            <button class="btn" onclick="nextPage(2)">Klik di sini, Sayang! ✨</button>
+        </div>
+
+        <div class="page" id="p2">
+            <span class="emoji">🥺</span>
+            <p>SEMANGAT YAAA!<br>Aku tau haid itu sakit, apalagi hari pertama...</p>
+            <p><strong>UTUTU SEMANGAT YAA CANTIKKK! 💖</strong></p>
+            <button class="btn" onclick="nextPage(3)">Next 🧸</button>
+        </div>
+
+        <div class="page" id="p3">
+            <span class="emoji">🥰</span>
+            <h1>I LOVEEE YOUU</h1>
+            <p>Udah jangan sedih/sakit lagi yaa, aku di sini nemenin kamu!</p>
+            <button class="btn" onclick="nextPage(4)">Klik lagi yaa.. 💌</button>
+        </div>
+
+        <div class="page" id="p4">
+            <span class="emoji">😴</span>
+            <p><strong>Bobo yaaaa jangan begadang okeiii!</strong></p>
+            <p>Istirahat yang cukup biar besok badannya enakan.. ✨</p>
+            <button class="btn" onclick="nextPage(5)">Lanjut ☁️</button>
+        </div>
+
+        <div class="page" id="p5">
+            <span class="emoji">🎀</span>
+            <p>Akuu akan selalu menemanimu di hari-harimu yang indahhh!</p>
+            <button class="btn" onclick="nextPage(6)">Ada lagi nih.. 👉👈</button>
+        </div>
+
+        <div class="page" id="p6">
+            <span class="emoji">🫂</span>
+            <p>Kalo ada masalah di omongin ya ke akuu bub, aku selalu ada buat kamu kapanpun..</p>
+            <p><strong>Aku akan nemanin kamu terussss bubbb!</strong></p>
+            <button class="btn" onclick="nextPage(7)">Lanjut sayang 💖</button>
+        </div>
+
+        <div class="page" id="p7">
+            <span class="emoji">📱</span>
+            <p>Selalu kabari akuu mau kemana aja ya bub, aku selaluuu nungguin kabar kamuuu..</p>
+            <p><strong>Dannn aku selalu sayang kamuu buuubububububu!</strong></p>
+            <button class="btn" onclick="nextPage(8)">Next 🧸</button>
+        </div>
+
+        <div class="page" id="p8">
+            <span class="emoji">🤡</span>
+            <p>Maaaf yaa kalo aku masih konyollll, tapii kamuu harus ingat aku cuman punya kamu...</p>
+            <p><strong>Dan kamu akan menjadii satu satunya bubbbbbbb!</strong></p>
+            <button class="btn" onclick="nextPage(9)">Pegang janjiku ✨</button>
+        </div>
+
+        <div class="page" id="p9">
+            <span class="emoji">🩹</span>
+            <p>Kalooo kamuu terlukaa diobatinn yaaa bubbbb aku khawatir kamuu kenapaaa kenapaa sayanggggkuu cintaaaakuuuuu!</p>
+            <p><strong>Akuuu mauu baiik baik ajaa bubbbb..</strong></p>
+            <button class="btn" onclick="nextPage(10)">Terakhir.. 💌</button>
+        </div>
+
+        <div class="page" id="p10">
+            <span class="emoji">💍</span>
+			<p><strong>I LOVEEEEEEE YOUUU FOREVER!</strong></p>
+            <p>Kamuuu ingatt yaaa bubbb, akuuu udaah milih kamu yaa pasti kamuu doang. Akuu nehhh tulusss bubb!</p>
+            <p>Akuu percaayaaa saamm kamuu bubb jangan kecewainn aku yaa bubb..</p>
+            <h1>I LOVEEE YOUUU BUB!</h1>
+            <p>Pacar aku yang palinggg akuuu sayangggggg dan cintaaaaiiiiiiiiii ❤️</p>
+            <button class="btn" onclick="nextPage(1)">Ulang dari awal ❤️</button>
+        </div>
+    </div>
+
+    <script>
+        function nextPage(pageNumber) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById('p' + pageNumber).classList.add('active');
+        }
+
+        function createHeart() {
+            const container = document.getElementById('heart-container');
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+            heart.style.animationDuration = Math.random() * 3 + 3 + 's';
+            
+            container.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 400);
+    </script>
+</body>
+</html>
